@@ -1,0 +1,17 @@
+# Trained models, extracted features, and audio
+models/*.joblib
+feature_cache/
+features.csv
+*.au
+*.wav
+*.mp3
+*.rar
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
